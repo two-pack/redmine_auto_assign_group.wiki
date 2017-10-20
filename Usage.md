@@ -1,6 +1,3 @@
-Usage
-===============================
-
 Following operations are needed to log in with Administrator.
 
 New Rule
