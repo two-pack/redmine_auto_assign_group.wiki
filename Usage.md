@@ -6,7 +6,7 @@ New Rule
 2. Select group which you want to add rules.  
    *NOTE: CANNOT create rules for builtin groups.*
 3. Go to **Rules** tab.  
-   ![New rule](wiki/images/groups_rules_tab_new_rule.png)
+   ![New rule](../wiki/images/groups_rules_tab_new_rule.png)
 4. Click **New rule**.  
 5. Input **Name** and **Rule** and Click **Create** button.  
    ![Input rule](wiki/images/groups_rules_tab_input_rule.png)
