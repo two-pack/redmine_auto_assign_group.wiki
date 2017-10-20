@@ -9,10 +9,10 @@ New Rule
    ![New rule](../wiki/images/groups_rules_tab_new_rule.png)
 4. Click **New rule**.  
 5. Input **Name** and **Rule** and Click **Create** button.  
-   ![Input rule](wiki/images/groups_rules_tab_input_rule.png)
+   ![Input rule](../wiki/images/groups_rules_tab_input_rule.png)
    * Rule is expressed by [regular expression for Ruby](https://ruby-doc.org/docs/ruby-doc-bundle/UsersGuide/rg/regexp.html).
 6. After that, Added rule in the Rules tab, and the group is assigned when new users are created.  
-   ![Rules tab](wiki/images/groups_rules_tab_rule_exist.png)  
+   ![Rules tab](../wiki/images/groups_rules_tab_rule_exist.png)  
 **NOTE: Check to assign group correctly after creating new rules.**
 
 Edit rule
